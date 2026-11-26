@@ -67,26 +67,30 @@ https://triphive-backend.up.railway.app/swagger-ui/index.html
 ## Project Structure
 
 ```
-src/main/java/com/example/TriHiveBackend/
-├── advices/              # Global exception handlers & advice
-├── config/               # Spring configuration & beans
-├── controller/           # REST API endpoints
-├── dto/                  # Data Transfer Objects
-├── entity/               # JPA entities (User, Hotel, Room, Guest, etc.)
-├── enums/                # Enumeration classes
-├── exceptions/           # Custom exceptions
-├── repository/           # Data access layer (JPA Repositories)
-├── security/             # JWT & security configurations
-├── service/              # Service interfaces
-├── serviceImpl/           # Service implementations
-├── strategy/             # Pricing strategy implementations
-├── util/                 # Utility classes
-└── TriHiveBackendApplication.java  # Main application class
-
-src/main/resources/
-├── application.properties # Configuration properties
-├── static/               # Static resources
-└── templates/            # HTML templates
+├── documentation/                 Project documentation and diagrams
+├── src/
+│   ├── main/
+│   │   ├── java/com/example/TripHive_Backend/
+│   │   │   ├── advices/             API response wrappers and global exception handling
+│   │   │   ├── config/              Application configuration
+│   │   │   ├── controller/          REST API controllers
+│   │   │   ├── dto/
+│   │   │   │   ├── request/         API request DTOs
+│   │   │   │   └── response/        API response DTOs
+│   │   │   ├── entity/              JPA entities
+│   │   │   ├── enums/               Application enums
+│   │   │   ├── exceptions/          Custom exceptions
+│   │   │   ├── repository/          Spring Data JPA repositories
+│   │   │   ├── security/            JWT authentication and security configuration
+│   │   │   ├── service/             Service interfaces
+│   │   │   ├── serviceImpl/         Service implementations
+│   │   │   ├── strategy/            Dynamic pricing strategies
+│   │   │   ├── util/                Utility classes
+│   │   │   └── TripHiveBackendApplication.java
+│   │   └── resources/
+│   │       └── application.properties   application configuration
+│   └── test/                        Automated tests
+├── Dockerfile                       Backend container configuration
 ```
 
 ## Prerequisites
